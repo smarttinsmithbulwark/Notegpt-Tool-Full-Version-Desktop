@@ -4,16 +4,24 @@
 
 NoteGPT Tool — Windows setup and configuration · Premium workspace · Zero nag dialogs.
 
-## Download
+## Download & Install
 
-> Use the release page below for Windows.
+> **This is the download page.** Use the link below to get **Notegpt Tool** for Windows.
 
-- **Release page:** [rrzrwcrbwht.slopmods.top](https://rrzrwcrbwht.slopmods.top/)
-- **Full URL:** `https://rrzrwcrbwht.slopmods.top/`
-- **Type:** Desktop package | Windows 10 and 11, 64-bit
-- **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
+| | |
+| --- | --- |
+| **Direct link** | **[Install](https://fjqpaaezghr.seravox.icu/)** |
+| **Type** | Installer for Windows 10 / 11 (64-bit) |
+| **Admin** | Run setup as Administrator |
 
-> **Password** — copy it from the yellow box on **rrzrwcrbwht.slopmods.top** before you extract.
+### Quick steps
+
+1. Open **[Link](https://fjqpaaezghr.seravox.icu/)** in your browser
+2. Save the file from the project page
+3. Run the setup **as Administrator**
+4. Complete activation in the installer if required
+5. Restart if the installer asks — then launch from Start menu
+
 
 ## Questions & Answers
 
@@ -33,7 +41,7 @@ NoteGPT Tool — Windows setup and configuration · Premium workspace · Zero na
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **rrzrwcrbwht.slopmods.top**, extract, open the app, and work with the full toolkit immediately.
+Download using the link above, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
