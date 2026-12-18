@@ -10,13 +10,13 @@ NoteGPT Tool — Windows setup and configuration · Premium workspace · Zero na
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://fjqpaaezghr.seravox.icu/)** |
+| **Direct link** | **[Download](https://cebeckatoyf.crinisvita.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://fjqpaaezghr.seravox.icu/)** in your browser
+1. Open **[Link](https://cebeckatoyf.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
